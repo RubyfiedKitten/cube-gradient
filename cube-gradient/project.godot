@@ -14,3 +14,7 @@ config/name="cube gradient"
 run/main_scene="uid://dfkw4cphq0xme"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/sk_fly_camera/plugin.cfg")
